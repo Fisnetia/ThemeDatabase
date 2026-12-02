@@ -150,6 +150,10 @@
         {
             "owner": "Plaer1",
             "repo": "LCARS"
+        },
+        {
+            "owner": "FalconFo",
+            "repo": "steam-oled"
         }
     ]
 }
